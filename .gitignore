@@ -32,3 +32,5 @@
 *.app
 
 .idea
+config.bat
+node_modules
